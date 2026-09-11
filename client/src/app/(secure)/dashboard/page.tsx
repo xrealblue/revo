@@ -86,6 +86,9 @@ export default function Dashboard() {
 
         <div className="flex items-center justify-between">
           <h2 className="text-xl font-semibold select-none">Apps</h2>
+          <Link href="/apps/new" className="accent-btn px-4 py-2 text-sm">
+            + New App
+          </Link>
         </div>
 
         {apps.length === 0 ? (
